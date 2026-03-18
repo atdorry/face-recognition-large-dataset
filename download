@@ -1,0 +1,8 @@
+images/
+unknown_faces/
+screenshots/
+face_encodings_cache.pkl
+attendance_*.csv
+__pycache__/
+*.pyc
+.env
